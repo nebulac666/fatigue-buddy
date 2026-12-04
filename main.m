@@ -598,6 +598,9 @@ static BOOL exportMonitoringHistory(NSURL *source, NSURL *destination) {
 }
 
 - (void)applicationDidFinishLaunching:(NSNotification *)notification {
+    NSURL *iconURL = [NSBundle.mainBundle URLForResource:@"AppIcon" withExtension:@"icns"];
+    NSImage *icon = iconURL ? [[NSImage alloc] initWithContentsOfURL:iconURL] : nil;
+    if (icon.isValid) NSApp.applicationIconImage = icon;
     _queue = dispatch_queue_create("local.fatiguebuddy.camera", DISPATCH_QUEUE_SERIAL);
     _window = [[WidgetWindow alloc] initWithContentRect:NSMakeRect(0, 0, 246, 302)
         styleMask:NSWindowStyleMaskBorderless backing:NSBackingStoreBuffered defer:NO];

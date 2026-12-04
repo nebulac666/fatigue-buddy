@@ -39,11 +39,11 @@ macOS 13+ · Objective-C / AppKit · Apple Vision · 本机处理 · SQLite 历�
 
 ### 下载预览版
 
-从 [GitHub Releases](https://github.com/nebulac666/fatigue-buddy/releases) 下载 FatigueBuddy-v0.1.0-macos-arm64.zip，解压后将「困困搭档.app」放入应用程序文件夹并打开。
+从 [GitHub Releases](https://github.com/nebulac666/fatigue-buddy/releases) 下载 FatigueBuddy-v0.1.1-macos-arm64.zip，解压后将「困困搭档.app」放入应用程序文件夹并打开。
 
 首个二进制包面向 Apple Silicon，要求 macOS 13+。应用使用本机 ad-hoc 签名，尚未通过 Apple 公证。系统可能阻止首次启动，请核对来源和 SHA-256 校验值后，按系统设置中「隐私与安全性」的提示处理。也可以按下方步骤从源码构建。
 
-当前版本为 v0.1.0 预览版，适合个人试用与反馈。
+当前版本为 v0.1.1 预览版，适合个人试用与反馈。
 
 ### 环境
 
